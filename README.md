@@ -2,7 +2,7 @@
 
 <p>Welcome to my page! <br/>
 <br/> 
-I'm Jihwan Yang, Full-Stack Developer, Finance & AI Enthusiast 🔥 <br/>
+I'm Jihwan Yang, Developer, Finance & AI Enthusiast 🔥 <br/>
 Founder of Dartify - AI powered platform that revolutionizes financial analysis 📈 <br/>
 </p>
 
